@@ -31,7 +31,7 @@ jobs:
         uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
 
       - name: Update dependencies and open a pull request
-        uses: pnpm/update@76f98d727df25f56f9bbd38e60ad663fd785d3d4 # v0.0.0
+        uses: pnpm/update@5bd0720faaf9d3a74c4f8363b069a602a532ac4b # v0.1.1
         with:
           # Only bumps devEngines.runtime, leaving .node-version and engines.node
           # pinned to the old version.
